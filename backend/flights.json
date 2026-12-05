@@ -64,9 +64,19 @@
     "std": "09:05",
     "terminal": "Hajj"
   },
+  "2S6212": {
+    "destination": "VAS",
+    "std": "05:35",
+    "terminal": "Hajj"
+  },
   "2S6214": {
     "destination": "IST",
     "std": "03:30",
+    "terminal": "Hajj"
+  },
+  "2S6221": {
+    "destination": "IST",
+    "std": "22:35",
     "terminal": "Hajj"
   },
   "2S6248": {
@@ -79,6 +89,26 @@
     "std": "22:40",
     "terminal": "Hajj"
   },
+  "2S6457": {
+    "destination": "ESB",
+    "std": "10:05",
+    "terminal": "Hajj"
+  },
+  "2S6525": {
+    "destination": "ESB",
+    "std": "17:00",
+    "terminal": "Hajj"
+  },
+  "2S6527": {
+    "destination": "SZF",
+    "std": "14:00",
+    "terminal": "Hajj"
+  },
+  "2S6533": {
+    "destination": "ADB",
+    "std": "05:25",
+    "terminal": "Hajj"
+  },
   "2S6561": {
     "destination": "KFS",
     "std": "04:50",
@@ -87,6 +117,21 @@
   "2S6662": {
     "destination": "ESB",
     "std": "12:10",
+    "terminal": "Hajj"
+  },
+  "2S6927": {
+    "destination": "EZS",
+    "std": "20:30",
+    "terminal": "Hajj"
+  },
+  "2S6929": {
+    "destination": "IST",
+    "std": "00:20",
+    "terminal": "Hajj"
+  },
+  "2S6931": {
+    "destination": "SZF",
+    "std": "17:10",
     "terminal": "Hajj"
   },
   "2S6939": {
@@ -204,6 +249,11 @@
     "std": "01:50",
     "terminal": "Hajj"
   },
+  "7Q176": {
+    "destination": "FEG",
+    "std": "17:40",
+    "terminal": "Hajj"
+  },
   "7Q178": {
     "destination": "NMA",
     "std": "10:55",
@@ -302,6 +352,11 @@
   "A49003": {
     "destination": "GRV",
     "std": "01:45",
+    "terminal": "Hajj"
+  },
+  "AH403": {
+    "destination": "BLJ",
+    "std": "01:30",
     "terminal": "Hajj"
   },
   "AH4323": {
@@ -664,6 +719,11 @@
     "std": "23:30",
     "terminal": "Hajj"
   },
+  "BJ4781": {
+    "destination": "TUN",
+    "std": "00:50",
+    "terminal": "Hajj"
+  },
   "BM3001": {
     "destination": "MJI",
     "std": "13:30",
@@ -807,6 +867,11 @@
   "C63328": {
     "destination": "FEG",
     "std": "18:00",
+    "terminal": "Hajj"
+  },
+  "D31003": {
+    "destination": "MGQ",
+    "std": "13:15",
     "terminal": "Hajj"
   },
   "D3165": {
@@ -1102,6 +1167,11 @@
   "E5382": {
     "destination": "CAI",
     "std": "22:10",
+    "terminal": "T4"
+  },
+  "E5392": {
+    "destination": "ALY",
+    "std": "07:55",
     "terminal": "T4"
   },
   "E5394": {
@@ -2269,6 +2339,11 @@
     "std": "10:30",
     "terminal": "Hajj"
   },
+  "FH9198": {
+    "destination": "RZV",
+    "std": "20:05",
+    "terminal": "Hajj"
+  },
   "FH9218": {
     "destination": "DIY",
     "std": "21:50",
@@ -2894,9 +2969,19 @@
     "std": "09:40",
     "terminal": "T1"
   },
+  "HH4506": {
+    "destination": "TAS",
+    "std": "02:25",
+    "terminal": "Hajj"
+  },
   "HH502": {
     "destination": "TAS",
     "std": "18:30",
+    "terminal": "Hajj"
+  },
+  "HH5506": {
+    "destination": "TAS",
+    "std": "10:10",
     "terminal": "Hajj"
   },
   "HU7914": {
@@ -3664,6 +3749,11 @@
     "std": "10:10",
     "terminal": "T4"
   },
+  "IX850": {
+    "destination": "IXE",
+    "std": "12:40",
+    "terminal": "T4"
+  },
   "IX940": {
     "destination": "HYD",
     "std": "10:00",
@@ -4419,6 +4509,11 @@
     "std": "07:40",
     "terminal": "T1"
   },
+  "MS421": {
+    "destination": "ASW",
+    "std": "03:50",
+    "terminal": "T1"
+  },
   "MS433": {
     "destination": "CAI",
     "std": "07:10",
@@ -4534,6 +4629,11 @@
     "std": "12:00",
     "terminal": "Hajj"
   },
+  "NB1504": {
+    "destination": "BEN",
+    "std": "12:00",
+    "terminal": "Hajj"
+  },
   "NB1506": {
     "destination": "BEN",
     "std": "12:00",
@@ -4589,7 +4689,17 @@
     "std": "13:00",
     "terminal": "Hajj"
   },
+  "NB1552": {
+    "destination": "MJI",
+    "std": "12:55",
+    "terminal": "Hajj"
+  },
   "NB1553": {
+    "destination": "MJI",
+    "std": "00:05",
+    "terminal": "Hajj"
+  },
+  "NB1554": {
     "destination": "MJI",
     "std": "00:05",
     "terminal": "Hajj"
@@ -4707,6 +4817,11 @@
   "OD706": {
     "destination": "KUL",
     "std": "17:35",
+    "terminal": "Hajj"
+  },
+  "OV1282": {
+    "destination": "MCT",
+    "std": "17:15",
     "terminal": "Hajj"
   },
   "OV282": {
@@ -4857,6 +4972,11 @@
   "PA873": {
     "destination": "MUX",
     "std": "03:45",
+    "terminal": "Hajj"
+  },
+  "PC6111": {
+    "destination": "VAN",
+    "std": "15:00",
     "terminal": "Hajj"
   },
   "PC6117": {
@@ -5644,6 +5764,11 @@
     "std": "02:00",
     "terminal": "Hajj"
   },
+  "RQ960": {
+    "destination": "KBL",
+    "std": "02:00",
+    "terminal": "Hajj"
+  },
   "RQ994": {
     "destination": "KBL",
     "std": "02:00",
@@ -5757,6 +5882,11 @@
   "SM472": {
     "destination": "CAI",
     "std": "05:30",
+    "terminal": "T4"
+  },
+  "SM474": {
+    "destination": "HRG",
+    "std": "07:10",
     "terminal": "T4"
   },
   "SM476": {
@@ -5924,9 +6054,19 @@
     "std": "19:45",
     "terminal": "T4"
   },
+  "SV105": {
+    "destination": "LHR",
+    "std": "10:40",
+    "terminal": "T1"
+  },
   "SV111": {
     "destination": "LHR",
     "std": "03:05",
+    "terminal": "T1"
+  },
+  "SV113": {
+    "destination": "LHR",
+    "std": "02:40",
     "terminal": "T1"
   },
   "SV115": {
@@ -6059,6 +6199,11 @@
     "std": "00:40",
     "terminal": "Hajj"
   },
+  "SV2068": {
+    "destination": "ORN",
+    "std": "10:10",
+    "terminal": "Hajj"
+  },
   "SV2082": {
     "destination": "ALG",
     "std": "08:00",
@@ -6143,6 +6288,11 @@
     "destination": "GVA",
     "std": "09:40",
     "terminal": "T1"
+  },
+  "SV2444": {
+    "destination": "CZL",
+    "std": "12:00",
+    "terminal": "Hajj"
   },
   "SV2448": {
     "destination": "TUN",
@@ -6244,6 +6394,66 @@
     "std": "09:40",
     "terminal": "T1"
   },
+  "SV2802": {
+    "destination": "LHE",
+    "std": "17:00",
+    "terminal": "Hajj"
+  },
+  "SV2804": {
+    "destination": "ISB",
+    "std": "06:30",
+    "terminal": "Hajj"
+  },
+  "SV2806": {
+    "destination": "ISB",
+    "std": "00:35",
+    "terminal": "Hajj"
+  },
+  "SV2808": {
+    "destination": "MUX",
+    "std": "10:15",
+    "terminal": "Hajj"
+  },
+  "SV2810": {
+    "destination": "LHE",
+    "std": "08:10",
+    "terminal": "Hajj"
+  },
+  "SV2812": {
+    "destination": "ISB",
+    "std": "16:55",
+    "terminal": "Hajj"
+  },
+  "SV2814": {
+    "destination": "PEW",
+    "std": "22:10",
+    "terminal": "Hajj"
+  },
+  "SV2816": {
+    "destination": "LHE",
+    "std": "01:10",
+    "terminal": "Hajj"
+  },
+  "SV2818": {
+    "destination": "ISB",
+    "std": "16:55",
+    "terminal": "Hajj"
+  },
+  "SV2820": {
+    "destination": "LHE",
+    "std": "08:10",
+    "terminal": "Hajj"
+  },
+  "SV2822": {
+    "destination": "ISB",
+    "std": "22:10",
+    "terminal": "Hajj"
+  },
+  "SV2826": {
+    "destination": "LHE",
+    "std": "08:10",
+    "terminal": "Hajj"
+  },
   "SV2828": {
     "destination": "MUX",
     "std": "01:15",
@@ -6258,6 +6468,11 @@
     "destination": "LHE",
     "std": "16:35",
     "terminal": "T1"
+  },
+  "SV2866": {
+    "destination": "LHE",
+    "std": "00:50",
+    "terminal": "Hajj"
   },
   "SV301": {
     "destination": "CAI",
@@ -6587,6 +6802,11 @@
   "SV3588": {
     "destination": "DXB",
     "std": "07:25",
+    "terminal": "T1"
+  },
+  "SV3604": {
+    "destination": "CGK",
+    "std": "19:25",
     "terminal": "T1"
   },
   "SV3608": {
@@ -7799,9 +8019,19 @@
     "std": "06:10",
     "terminal": "T1"
   },
+  "SV712": {
+    "destination": "CCJ",
+    "std": "00:50",
+    "terminal": "T1"
+  },
   "SV714": {
     "destination": "CCJ",
     "std": "01:00",
+    "terminal": "T1"
+  },
+  "SV716": {
+    "destination": "CCJ",
+    "std": "16:25",
     "terminal": "T1"
   },
   "SV722": {
@@ -7824,6 +8054,11 @@
     "std": "09:25",
     "terminal": "T1"
   },
+  "SV730": {
+    "destination": "ISB",
+    "std": "16:10",
+    "terminal": "T1"
+  },
   "SV732": {
     "destination": "LHE",
     "std": "09:45",
@@ -7832,6 +8067,11 @@
   "SV734": {
     "destination": "LHE",
     "std": "03:05",
+    "terminal": "T1"
+  },
+  "SV736": {
+    "destination": "LHE",
+    "std": "14:00",
     "terminal": "T1"
   },
   "SV738": {
@@ -8099,9 +8339,19 @@
     "std": "07:30",
     "terminal": "T1"
   },
+  "SV9999": {
+    "destination": "ALG",
+    "std": "09:25",
+    "terminal": "T1"
+  },
   "SZ126": {
     "destination": "DYU",
     "std": "04:05",
+    "terminal": "Hajj"
+  },
+  "SZ426": {
+    "destination": "DYU",
+    "std": "08:30",
     "terminal": "Hajj"
   },
   "TK115": {
@@ -8609,6 +8859,11 @@
     "std": "04:30",
     "terminal": "Hajj"
   },
+  "VF1566": {
+    "destination": "ESB",
+    "std": "21:30",
+    "terminal": "T4"
+  },
   "VF1568": {
     "destination": "ESB",
     "std": "18:05",
@@ -8989,6 +9244,11 @@
     "std": "18:55",
     "terminal": "Hajj"
   },
+  "XC9639": {
+    "destination": "YEI",
+    "std": "11:45",
+    "terminal": "Hajj"
+  },
   "XC9702": {
     "destination": "YEI",
     "std": "13:05",
@@ -9079,6 +9339,11 @@
     "std": "14:25",
     "terminal": "T1"
   },
+  "XY1663": {
+    "destination": "CMN",
+    "std": "15:40",
+    "terminal": "T1"
+  },
   "XY1671": {
     "destination": "RBA",
     "std": "16:40",
@@ -9129,6 +9394,16 @@
     "std": "12:50",
     "terminal": "T1"
   },
+  "XY523": {
+    "destination": "DWC",
+    "std": "18:00",
+    "terminal": "T1"
+  },
+  "XY525": {
+    "destination": "ADJ",
+    "std": "10:20",
+    "terminal": "T1"
+  },
   "XY527": {
     "destination": "BAH",
     "std": "15:45",
@@ -9147,6 +9422,11 @@
   "XY541": {
     "destination": "KWI",
     "std": "07:00",
+    "terminal": "T1"
+  },
+  "XY545": {
+    "destination": "KHI",
+    "std": "21:00",
     "terminal": "T1"
   },
   "XY549": {
@@ -9434,6 +9714,11 @@
     "std": "08:35",
     "terminal": "T1"
   },
+  "XY679": {
+    "destination": "SKT",
+    "std": "04:15",
+    "terminal": "T1"
+  },
   "XY683": {
     "destination": "EBB",
     "std": "22:40",
@@ -9442,6 +9727,11 @@
   "XY685": {
     "destination": "ADD",
     "std": "02:25",
+    "terminal": "T1"
+  },
+  "XY687": {
+    "destination": "TUN",
+    "std": "03:15",
     "terminal": "T1"
   },
   "XY689": {
@@ -10037,6 +10327,11 @@
   "YI5511": {
     "destination": "MJI",
     "std": "14:00",
+    "terminal": "Hajj"
+  },
+  "YI5515": {
+    "destination": "MJI",
+    "std": "02:00",
     "terminal": "Hajj"
   },
   "YI5521": {
