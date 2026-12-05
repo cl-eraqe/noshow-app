@@ -33,9 +33,18 @@ listed at the end.
 Domestic flights are skipped: the app covers international departures only.
 A row counts as domestic when the file's Type column says so, or when its
 destination is a Saudi airport.
+
+Last seen: every international flight in the file has the day it was listed
+recorded in flights-seen.json, next to the output, keeping the latest day per
+flight. A merge only rewrites what changed, so flights.json cannot tell a
+flight still flying from one that stopped months ago; this file can. The day
+comes from the file's Date column when it has one, else from --date=YYYY-MM-DD,
+else today in Jeddah. With --seen-only the dates are recorded and the flights
+themselves are left untouched.
 """
 
 import csv
+import datetime
 import json
 import re
 import sys
@@ -55,6 +64,7 @@ HEADERS = {
     "std":         ("المجدول", "std", "scheduled", "time"),
     "terminal":    ("الصالة", "terminal"),
     "type":        ("النوع", "type"),          # optional: International / Domestic
+    "date":        ("التاريخ", "date"),        # optional: the day the row was listed
 }
 
 # Saudi airports, for files without a Type column.
@@ -87,6 +97,21 @@ def format_std(raw):
     s = str(raw).strip()
     m = re.match(r"^(\d{1,2}):(\d{2})", s)
     return f"{int(m.group(1)):02d}:{m.group(2)}" if m else s
+
+
+def format_date(raw):
+    """Normalize a listing day to YYYY-MM-DD, from text or an Excel date cell."""
+    if hasattr(raw, "strftime"):
+        return raw.strftime("%Y-%m-%d")
+    s = str(raw or "").strip()[:10]
+    try:
+        return datetime.datetime.strptime(s, "%Y-%m-%d").strftime("%Y-%m-%d")
+    except ValueError:
+        return None
+
+
+def jeddah_today():
+    return (datetime.datetime.utcnow() + datetime.timedelta(hours=3)).strftime("%Y-%m-%d")
 
 
 def normalize_terminal(raw):
@@ -143,10 +168,16 @@ def main():
 
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     replace = "--replace" in sys.argv
+    seen_only = "--seen-only" in sys.argv
+    date_arg = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--date=")), None)
+    if date_arg and not format_date(date_arg):
+        print(f"ERROR: --date must be YYYY-MM-DD, got {date_arg!r}")
+        sys.exit(1)
 
     input_path = Path(args[0])
     base_dir = Path(__file__).parent.parent
     output_path = Path(args[1]) if len(args) >= 2 else base_dir / "flights.json"
+    seen_path = output_path.with_name("flights-seen.json")
     airports_path = base_dir / "airports.json"
 
     header, rows = read_rows(input_path)
@@ -164,6 +195,14 @@ def main():
     if output_path.exists() and not replace:
         existing = json.loads(output_path.read_text(encoding="utf-8"))
     flights = dict(existing)
+
+    # A file without a Date column is taken as one day's list: --date, else today.
+    default_day = format_date(date_arg) if date_arg else None
+    if "date" not in cols and not default_day:
+        default_day = jeddah_today()
+        print(f"No Date column and no --date: recording these flights as seen on {default_day}.")
+    seen = json.loads(seen_path.read_text(encoding="utf-8")) if seen_path.exists() else {}
+    seen_days = set()
 
     added, updated, unchanged = [], [], 0
     unknown_terminal, unknown_airport = [], {}
@@ -184,6 +223,14 @@ def main():
         if dest and dest not in airports:
             unknown_airport.setdefault(dest, []).append(fn)
 
+        day = (format_date(row[cols["date"]]) if "date" in cols else None) or default_day
+        if day and (fn in flights or not seen_only):
+            seen_days.add(day)
+            if day > seen.get(fn, ""):
+                seen[fn] = day
+        if seen_only:
+            continue
+
         entry = {
             "destination": dest,
             "std": format_std(row[cols["std"]]),
@@ -198,6 +245,16 @@ def main():
             unchanged += 1
         flights[fn] = entry
 
+    seen_path.write_text(
+        json.dumps(dict(sorted(seen.items())), ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    span = f"{min(seen_days)} to {max(seen_days)}" if seen_days else "no day"
+    if seen_only:
+        print(f"{len(rows)} row(s) in the file -> last seen {span} recorded in {seen_path}")
+        print(f"  {len(seen)} flights have a last-seen day; flights untouched")
+        return
+
     output_path.write_text(
         json.dumps(dict(sorted(flights.items())), ensure_ascii=False, indent=2),
         encoding="utf-8",
@@ -205,6 +262,7 @@ def main():
 
     kept = len(flights) - len(added) - len(updated) - unchanged
     print(f"{len(rows)} row(s) in the file -> {output_path}")
+    print(f"  last seen {span} recorded in {seen_path.name}")
     if domestic:
         print(f"  skipped   {domestic:>5}   domestic (outside the app's scope)")
     print(f"  added     {len(added):>5}")
