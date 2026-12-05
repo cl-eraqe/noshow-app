@@ -409,6 +409,11 @@
     "country": "Senegal",
     "nationality": "Senegalese"
   },
+  "DWC": {
+    "city": "Dubai (Al Maktoum)",
+    "country": "United Arab Emirates",
+    "nationality": ""
+  },
   "DXB": {
     "city": "Dubai",
     "country": "United Arab Emirates",
@@ -1133,6 +1138,11 @@
     "city": "Surabaya",
     "country": "Indonesia",
     "nationality": "Indonesian"
+  },
+  "SVO": {
+    "city": "Moscow (Sheremetyevo)",
+    "country": "Russia",
+    "nationality": "Russian"
   },
   "SYZ": {
     "city": "Shiraz",
