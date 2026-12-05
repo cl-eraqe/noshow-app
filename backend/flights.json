@@ -6890,8 +6890,8 @@
     "terminal": "T1"
   },
   "SV3740": {
-    "destination": "BOM",
-    "std": "12:55",
+    "destination": "KUL",
+    "std": "21:10",
     "terminal": "T1"
   },
   "SV3756": {
@@ -8450,8 +8450,8 @@
     "terminal": "Hajj"
   },
   "TK5071": {
-    "destination": "IST",
-    "std": "21:45",
+    "destination": "GZP",
+    "std": "13:55",
     "terminal": "Hajj"
   },
   "TK5073": {
@@ -9570,8 +9570,8 @@
     "terminal": "T1"
   },
   "XY613": {
-    "destination": "JIB",
-    "std": "16:40",
+    "destination": "LYP",
+    "std": "04:00",
     "terminal": "T1"
   },
   "XY615": {
@@ -10355,8 +10355,8 @@
     "terminal": "Hajj"
   },
   "YI5551": {
-    "destination": "NIM",
-    "std": "14:00",
+    "destination": "MJI",
+    "std": "08:30",
     "terminal": "Hajj"
   },
   "YI5553": {
